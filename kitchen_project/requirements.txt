@@ -1,3 +1,0 @@
-mpi4py
-streamlit>=1.50
-pandas
