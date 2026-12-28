@@ -1,6 +1,6 @@
 # Distributed Restaurant Kitchen Simulator
 
-Abu Bakar Rizwan (B23F0001CS060) - PDC Lab Project
+
 
 ## 1. Setup on Windows (do this once, needs internet)
 
